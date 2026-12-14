@@ -13,7 +13,7 @@ Repository:
 
 Visual guide:
 
-[https://albertlopezyt.github.io/voice-builder-skill/](https://albertlopezyt.github.io/voice-builder-skill/)
+[https://albertdelegia.github.io/voice-builder-skill/](https://albertdelegia.github.io/voice-builder-skill/)
 
 For a Spanish step-by-step user guide, read [GUIA.md](GUIA.md).
 
